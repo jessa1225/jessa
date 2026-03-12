@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PCC-IT Grading System</title>
+<link rel="stylesheet" href="index style.css">
+</head>
+<body>
+
+<header>
+<h1>PCC-IT Grading System</h1>
+</header>
+
+<div class="container">
+
+<label>Student Name</label>
+<input type="text" id="studentName">
+
+<label>Section</label>
+<input type="text" id="section">
+
+<br><br>
+
+<button class="btn add" onclick="addSubject()">Add Subject</button>
+
+<table>
+
+<thead>
+<tr>
+<th>Subject</th>
+<th>Grade</th>
+<th>Edit</th>
+<th>Delete</th>
+</tr>
+</thead>
+
+<tbody id="subjectBody">
+
+<tr>
+<td>IAS 302</td>
+<td><input type="number" class="grade"></td>
+<td><button class="btn edit" onclick="editSubject(this)">Edit</button></td>
+<td><button class="btn delete" onclick="deleteSubject(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>SA 301</td>
+<td><input type="number" class="grade"></td>
+<td><button class="btn edit" onclick="editSubject(this)">Edit</button></td>
+<td><button class="btn delete" onclick="deleteSubject(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>SIA 302</td>
+<td><input type="number" class="grade"></td>
+<td><button class="btn edit" onclick="editSubject(this)">Edit</button></td>
+<td><button class="btn delete" onclick="deleteSubject(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>IT ELECT 3</td>
+<td><input type="number" class="grade"></td>
+<td><button class="btn edit" onclick="editSubject(this)">Edit</button></td>
+<td><button class="btn delete" onclick="deleteSubject(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>IT ELECT 4</td>
+<td><input type="number" class="grade"></td>
+<td><button class="btn edit" onclick="editSubject(this)">Edit</button></td>
+<td><button class="btn delete" onclick="deleteSubject(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>CAPSTONE</td>
+<td><input type="number" class="grade"></td>
+<td><button class="btn edit" onclick="editSubject(this)">Edit</button></td>
+<td><button class="btn delete" onclick="deleteSubject(this)">Delete</button></td>
+</tr>
+
+</tbody>
+</table>
+
+<br>
+
+<button class="btn compute" onclick="computeAverage()">Compute Average</button>
+<button class="btn save" onclick="saveRecord()">Save Record</button>
+
+<h3 id="averageResult"></h3>
+<div id="remarks"></div>
+
+</div>
+
+<div class="container">
+
+<h2>Saved Student Records</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Section</th>
+<th>Average</th>
+<th>Remarks</th>
+<th>Delete</th>
+</tr>
+</thead>
+
+<tbody id="recordTable"></tbody>
+
+</table>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
